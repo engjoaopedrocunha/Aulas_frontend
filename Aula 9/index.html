@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questionário Socioeconômico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h1>Questionário Socioeconômico</h1>
+        <p>Responda para nós mantermos uma qualidade</p>
+        <form action="/cadastro" method="POST">
+            <div class="form-group">
+                <label for="name" required>Nome:</label>
+                <input type="text" id="name" name="name" placeholder="Digite seu nome completo">
+            </div>
+
+            <div class="form-group">
+                <label for="cpf">CPF:</label>
+                <input type="tel" id="cpf" name="cpf" maxlength="14" placeholder="000.000.000-00" required>
+            </div>
+
+            <div class="form-group">
+                <label for="senha">Forneça uma senha:</label>
+                <input type="password" name="senha" id="senha" placeholder="••••••••">
+            </div>
+
+            <div class="form-group">
+                <label for="email">E-mail:</label>
+                <input type="email" name="email" id="email" placeholder="seu@email.com">
+            </div>
+
+            <div class="form-group">
+                <label for="data_nasc">Data de nascimento:</label>
+                <input type="date" id="data_nasc" name="data_nasc">
+            </div>
+
+            <div class="form-group">
+                <label for="num">Número de contato:</label>
+                <input type="tel" name="num" id="num" placeholder="(00) 00000-0000">
+            </div>
+
+            <div class="form-group">
+                <label>Sexo:</label>
+                <div class="radio-group">
+                    <input type="radio" name="sex" id="sex1" value="masculino">
+                    <label for="sex1" class="radio-custom">Masculino</label>
+                    
+                    <input type="radio" name="sex" id="sex2" value="feminino">
+                    <label for="sex2" class="radio-custom">Feminino</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Linguagens que programa:</label>
+                <div class="checkbox-group">
+                    <input type="checkbox" name="linguagens[]" id="html" value="HTML">
+                    <label for="html" class="checkbox-custom">HTML</label>
+                    
+                    <input type="checkbox" name="linguagens[]" id="css" value="CSS">
+                    <label for="css" class="checkbox-custom">CSS</label>
+                    
+                    <input type="checkbox" name="linguagens[]" id="js" value="JavaScript">
+                    <label for="js" class="checkbox-custom">JavaScript</label>
+                    
+                    <input type="checkbox" name="linguagens[]" id="python" value="Python">
+                    <label for="python" class="checkbox-custom">Python</label>
+                    
+                    <input type="checkbox" name="linguagens[]" id="c" value="C">
+                    <label for="c" class="checkbox-custom">C</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="ti-range">Taxa de conhecimento de TI:</label>
+                <input type="range" name="ti-range" id="ti-range" min="0" max="100" value="50">
+            </div>
+
+            <div class="form-group">
+                <label for="paises">Quais países você já visitou?</label>
+                <select name="paises" id="paises">
+                    <option style="color: black;" value="">Selecione...</option>
+                    <option style="color: black;" value="brasil">Brasil</option>
+                    <option style="color: black;" value="china">China</option>
+                    <option style="color: black;" value="espanha">Espanha</option>
+                </select>
+            </div>
+
+            <button type="submit">Enviar</button>
+            <button type="reset">Apagar</button>
+        </form>
+    </div>
+</body>
+</html>

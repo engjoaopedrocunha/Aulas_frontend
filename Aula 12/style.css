@@ -1,0 +1,10 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+h1{
+    font-family: "Press Start 2P", system-ui;
+}
+p{
+    font: italic lighter 1.7em Verdana,Tahoma,sans-serif;
+    text-align: justify;
+}

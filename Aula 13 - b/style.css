@@ -1,0 +1,30 @@
+@charset "UTF-8";
+
+body{
+    font: normal 1em Verdana;
+}
+
+a{
+    text-decoration: none;
+    font-weight: bold;
+    color:red;
+}
+
+a:visited{
+    color:darkred;
+}
+
+button>a:hover{
+    background-color: black;
+    color:white;
+}
+
+.especial::before{
+    content:">>";
+    font-weight:bold
+}
+
+.especial::after{
+    content:"<<";
+    font-weight:bold
+}

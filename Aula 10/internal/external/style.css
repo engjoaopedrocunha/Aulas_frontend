@@ -1,0 +1,17 @@
+@charset "UTF-8";
+
+body{
+    background-color: brown;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: yellow;
+}
+
+h1{
+    font-size: 18pt;
+    color:orange;
+    background-color: gray;
+}
+
+h2{
+    color: aqua;
+}

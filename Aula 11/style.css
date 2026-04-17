@@ -1,0 +1,13 @@
+@charset "UTF-8";
+
+body{
+    background-image: radial-gradient(circle, #C0F0FF, #29b80a5a);
+}
+h1,h2{
+    color:#283437;
+    
+}
+
+p{
+    color:#474f51;
+}

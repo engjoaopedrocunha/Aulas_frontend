@@ -1,0 +1,26 @@
+@charset "UTF-8";
+
+body{
+    font: normal 1em Arial,Helvetica, sans-serif;
+}
+h1{
+    font-size:2em;
+    color:darkgreen;
+}
+h2{
+    color:green;
+}
+
+#titulo-principal{
+    background-color: green;
+    color:white;
+    text-align: center;
+}
+
+.topico{
+    text-align: center;
+}
+
+.texto{
+    text-align: justify;
+}

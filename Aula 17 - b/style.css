@@ -1,0 +1,15 @@
+:root {
+ font-size: 16px;
+}
+
+.card {
+ width: 300px;
+ padding: 1rem;
+ border: 1px solid #ccc;
+}
+
+@media (max-width: 780px) {
+ .card {
+   width: 100%;
+ }
+}

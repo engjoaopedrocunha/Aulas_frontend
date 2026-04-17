@@ -1,0 +1,15 @@
+.container {
+border: 2px solid black;
+height: 300px;
+display: grid;
+   grid-template-columns: 2fr 1fr;
+
+ 
+}
+
+.item {
+
+ background: lightblue;
+     padding: 20px;
+     border: 1px solid blue;
+}
